@@ -16,3 +16,5 @@ I hope you enjoy this project and find this wiki helpful!
 * [@vladimirpetrov](https://github.com/vladimirpetrov)
 * [@doflamingozk](https://github.com/DoflamingoZK)
 * [@imxnoobx](https://github.com/IMXNOOBX)
+
+NEMO Wiki originally created by [@Cryyz](https://github.com/Cryyz)
